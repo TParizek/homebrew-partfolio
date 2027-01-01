@@ -3,7 +3,7 @@ class Partfolio < Formula
   homepage "https://github.com/TParizek/partfolio"
   # The release workflow of TParizek/partfolio rewrites the next two lines.
   url "https://github.com/TParizek/partfolio/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "5d1c142df94b829f6fcf857ad03f0a565a5ee9a3850d4770867c014a3133a7e8"
   license "MIT"
 
   # The pinned CadQuery environment exists for Apple Silicon only.

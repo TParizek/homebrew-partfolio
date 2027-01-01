@@ -1,7 +1,7 @@
 cask "partfolio" do
   # The release workflow of TParizek/partfolio rewrites the next two lines.
   version "1.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "50b5e8ca8b06aef83841f178cdd156d3b699d28810d48371aa689394f9699e97"
 
   url "https://github.com/TParizek/partfolio/releases/download/v#{version}/Partfolio-#{version}.zip"
   name "Partfolio"
