@@ -1,0 +1,20 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tap this checkout
+        run: brew tap tparizek/partfolio "$GITHUB_WORKSPACE"
+      - run: brew style tparizek/partfolio
+      - run: brew install tparizek/partfolio/partfolio
+      - run: brew test tparizek/partfolio/partfolio
